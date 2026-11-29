@@ -136,7 +136,12 @@ A full-stack blogging platform built with React and Django REST Framework
 <tr>
 <td width="50%" valign="top">
 
+### 🌐 My Portfolio
+Personal developer portfolio showcasing my projects, technical skills, and development journey.
 
+`Typescript` `Javascript` `Portfolio` `Vercel` `Git` `CI/CD`
+
+[**Visit Portfolio →**](https://ravi-portfolio-two-sigma.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
