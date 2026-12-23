@@ -141,7 +141,7 @@ Personal developer portfolio showcasing my projects, technical skills, and devel
 
 `Typescript` `Javascript` `Portfolio` `Vercel` `Git` `CI/CD`
 
-[**Visit Portfolio →**](https://ravi-portfolio-two-sigma.vercel.app/)
+[**Visit Portfolio →**](https://porfoliorx.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
