@@ -25,7 +25,7 @@ you know my name 😅
 
 I'm from Pune who started with basic HTML/CSS and worked my way up to building full-stack applications with Django and MySQL — deployed and live.
 
-Currently pursuing **Diploma in AI/ML** after completing **ITI COPA** with Grade 88.90%. Working toward **B.Tech in AI/ML** via lateral entry.
+Currently pursuing **Diploma in AI/ML** after completing **ITI COPA** with Grade 88.90%. Working toward **B.Tech in AI/DS** via lateral entry.
 
 When I'm not coding, I'm planning my next project — right now that's **Ravix**, a programming language I'm building from scratch.
 
