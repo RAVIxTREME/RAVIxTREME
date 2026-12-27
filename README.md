@@ -90,7 +90,11 @@ When I'm not coding, I'm planning my next project — right now that's **Ravix**
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RAVIxTREME&theme=tokyo-night&hide_border=true" />
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RAVIxTREME&theme=tokyo-night&hide_border=true"
+    alt="Ravi's GitHub Activity Graph"
+    width="100%"
+  />
 </p>
 
 
